@@ -2,16 +2,16 @@
     "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
     "bugs": "https://github.com/ibi-group/isotropic-router/issues",
     "dependencies": {
-        "isotropic-component": "~0.0.0",
-        "isotropic-error": "~0.14.1",
-        "isotropic-later": "~0.15.1",
-        "isotropic-make": "~0.14.1",
-        "isotropic-route-table": "~0.0.0"
+        "isotropic-component": "~0.1.0",
+        "isotropic-error": "~0.15.0",
+        "isotropic-later": "~0.16.0",
+        "isotropic-make": "~0.14.2",
+        "isotropic-route-table": "~0.1.0"
     },
     "description": "A client-side router for isotropic-component pages",
     "devDependencies": {
         "@happy-dom/global-registrator": "~21.0.4",
-        "isotropic-dev-dependencies": "~0.5.0"
+        "isotropic-dev-dependencies": "~0.6.0"
     },
     "engines": {
         "node": "^26.15.1",
@@ -47,5 +47,5 @@
         "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
     },
     "type": "module",
-    "version": "0.0.0"
+    "version": "0.1.0"
 }
